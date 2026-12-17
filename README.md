@@ -43,7 +43,7 @@ I am a rigorous **JavaScript Backend Engineer** focused on designing resilient d
 
 ### 🤝 Strategic Engagement
 
-*   **Engineering Hub:** [github.com/YOUR_GITHUB_USERNAME](https://github.com/Cyber7711)
+*   **Engineering Hub:** [github.com/Cyber7711](https://github.com/Cyber7711)
 *   **Collaboration Inquiries:** Open-source architectures, deep systems optimization, and backend infrastructure auditing.
 
 <div align="center">
